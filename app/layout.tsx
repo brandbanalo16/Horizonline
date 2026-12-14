@@ -107,6 +107,14 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "window.dataLayer = window.dataLayer || []; function gtag(){window.dataLayer.push(arguments);} gtag('js', new Date());",
+          }}
+        />
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5SPFLBG2" />
+      </head>
       <body className={fonts}>
         {/* Organization + WebSite JSON-LD */}
         <script
